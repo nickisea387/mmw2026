@@ -1,394 +1,394 @@
 {
-  "updated": "2026-11-30T05:59:15.424600+00:00",
+  "updated": "2026-11-30T17:27:25.685916+00:00",
   "source": "google_news_rss",
   "signals": {
     "1": {
-      "articles": 76,
-      "score": 0.916
+      "articles": 94,
+      "score": 1.0
     },
     "2": {
-      "articles": 20,
-      "score": 0.241
+      "articles": 10,
+      "score": 0.106
     },
     "3": {
       "articles": 19,
-      "score": 0.229
+      "score": 0.202
     },
     "4": {
       "articles": 18,
-      "score": 0.217
+      "score": 0.191
     },
     "5": {
       "articles": 14,
-      "score": 0.169
+      "score": 0.149
     },
     "6": {
       "articles": 20,
-      "score": 0.241
+      "score": 0.213
     },
     "7": {
-      "articles": 34,
-      "score": 0.41
+      "articles": 20,
+      "score": 0.213
     },
     "8": {
-      "articles": 20,
-      "score": 0.241
+      "articles": 29,
+      "score": 0.309
     },
     "9": {
       "articles": 18,
-      "score": 0.217
+      "score": 0.191
     },
     "10": {
-      "articles": 38,
-      "score": 0.458
+      "articles": 78,
+      "score": 0.83
     },
     "11": {
-      "articles": 20,
-      "score": 0.241
+      "articles": 45,
+      "score": 0.479
     },
     "12": {
-      "articles": 23,
-      "score": 0.277
+      "articles": 24,
+      "score": 0.255
     },
     "13": {
-      "articles": 20,
-      "score": 0.241
+      "articles": 33,
+      "score": 0.351
     },
     "14": {
       "articles": 19,
-      "score": 0.229
+      "score": 0.202
     },
     "15": {
-      "articles": 18,
-      "score": 0.217
+      "articles": 19,
+      "score": 0.202
     },
     "16": {
       "articles": 15,
-      "score": 0.181
+      "score": 0.16
     },
     "17": {
       "articles": 8,
-      "score": 0.096
+      "score": 0.085
     },
     "18": {
-      "articles": 9,
-      "score": 0.108
+      "articles": 8,
+      "score": 0.085
     },
     "19": {
-      "articles": 17,
-      "score": 0.205
+      "articles": 16,
+      "score": 0.17
     },
     "20": {
       "articles": 13,
-      "score": 0.157
+      "score": 0.138
     },
     "21": {
-      "articles": 19,
-      "score": 0.229
+      "articles": 22,
+      "score": 0.234
     },
     "22": {
       "articles": 20,
-      "score": 0.241
+      "score": 0.213
     },
     "23": {
-      "articles": 26,
-      "score": 0.313
+      "articles": 27,
+      "score": 0.287
     },
     "24": {
-      "articles": 28,
-      "score": 0.337
+      "articles": 68,
+      "score": 0.723
     },
     "25": {
       "articles": 17,
-      "score": 0.205
+      "score": 0.181
     },
     "26": {
-      "articles": 40,
-      "score": 0.482
+      "articles": 41,
+      "score": 0.436
     },
     "27": {
-      "articles": 39,
-      "score": 0.47
+      "articles": 19,
+      "score": 0.202
     },
     "28": {
-      "articles": 20,
-      "score": 0.241
+      "articles": 30,
+      "score": 0.319
     },
     "29": {
-      "articles": 34,
-      "score": 0.41
+      "articles": 64,
+      "score": 0.681
     },
     "30": {
-      "articles": 18,
-      "score": 0.217
+      "articles": 19,
+      "score": 0.202
     },
     "31": {
-      "articles": 18,
-      "score": 0.217
+      "articles": 34,
+      "score": 0.362
     },
     "32": {
       "articles": 20,
-      "score": 0.241
+      "score": 0.213
     },
     "33": {
-      "articles": 23,
-      "score": 0.277
+      "articles": 58,
+      "score": 0.617
     },
     "34": {
-      "articles": 18,
-      "score": 0.217
+      "articles": 20,
+      "score": 0.213
     },
     "35": {
       "articles": 19,
-      "score": 0.229
+      "score": 0.202
     },
     "36": {
       "articles": 17,
-      "score": 0.205
+      "score": 0.181
     },
     "37": {
       "articles": 6,
-      "score": 0.072
+      "score": 0.064
     },
     "38": {
-      "articles": 16,
-      "score": 0.193
+      "articles": 12,
+      "score": 0.128
     },
     "39": {
-      "articles": 20,
-      "score": 0.241
+      "articles": 71,
+      "score": 0.755
     },
     "40": {
       "articles": 23,
-      "score": 0.277
+      "score": 0.245
     },
     "41": {
-      "articles": 48,
-      "score": 0.578
+      "articles": 19,
+      "score": 0.202
     },
     "42": {
-      "articles": 25,
-      "score": 0.301
+      "articles": 26,
+      "score": 0.277
     },
     "43": {
-      "articles": 20,
-      "score": 0.241
+      "articles": 91,
+      "score": 0.968
     },
     "44": {
       "articles": 16,
-      "score": 0.193
+      "score": 0.17
     },
     "45": {
       "articles": 20,
-      "score": 0.241
+      "score": 0.213
     },
     "46": {
-      "articles": 39,
-      "score": 0.47
+      "articles": 19,
+      "score": 0.202
     },
     "47": {
-      "articles": 54,
-      "score": 0.651
+      "articles": 77,
+      "score": 0.819
     },
     "48": {
-      "articles": 54,
-      "score": 0.651
+      "articles": 25,
+      "score": 0.266
     },
     "49": {
-      "articles": 45,
-      "score": 0.542
+      "articles": 20,
+      "score": 0.213
     },
     "50": {
-      "articles": 20,
-      "score": 0.241
+      "articles": 19,
+      "score": 0.202
     },
     "51": {
-      "articles": 31,
-      "score": 0.373
+      "articles": 30,
+      "score": 0.319
     },
     "52": {
       "articles": 0,
       "score": 0.0
     },
     "53": {
-      "articles": 19,
-      "score": 0.229
+      "articles": 20,
+      "score": 0.213
     },
     "54": {
       "articles": 20,
-      "score": 0.241
+      "score": 0.213
     },
     "55": {
       "articles": 20,
-      "score": 0.241
+      "score": 0.213
     },
     "56": {
       "articles": 17,
-      "score": 0.205
+      "score": 0.181
     },
     "57": {
       "articles": 4,
-      "score": 0.048
+      "score": 0.043
     },
     "58": {
-      "articles": 23,
-      "score": 0.277
+      "articles": 24,
+      "score": 0.255
     },
     "59": {
-      "articles": 10,
-      "score": 0.12
+      "articles": 24,
+      "score": 0.255
     },
     "60": {
       "articles": 20,
-      "score": 0.241
+      "score": 0.213
     },
     "61": {
-      "articles": 58,
-      "score": 0.699
+      "articles": 88,
+      "score": 0.936
     },
     "62": {
-      "articles": 38,
-      "score": 0.458
+      "articles": 28,
+      "score": 0.298
     },
     "63": {
-      "articles": 49,
-      "score": 0.59
+      "articles": 48,
+      "score": 0.511
     },
     "64": {
       "articles": 20,
-      "score": 0.241
+      "score": 0.213
     },
     "65": {
       "articles": 14,
-      "score": 0.169
+      "score": 0.149
     },
     "66": {
-      "articles": 54,
-      "score": 0.651
+      "articles": 41,
+      "score": 0.436
     },
     "67": {
-      "articles": 25,
-      "score": 0.301
+      "articles": 26,
+      "score": 0.277
     },
     "68": {
-      "articles": 31,
-      "score": 0.373
+      "articles": 55,
+      "score": 0.585
     },
     "69": {
       "articles": 20,
-      "score": 0.241
+      "score": 0.213
     },
     "70": {
       "articles": 20,
-      "score": 0.241
+      "score": 0.213
     },
     "71": {
-      "articles": 49,
-      "score": 0.59
+      "articles": 65,
+      "score": 0.691
     },
     "72": {
-      "articles": 23,
-      "score": 0.277
+      "articles": 20,
+      "score": 0.213
     },
     "73": {
-      "articles": 71,
-      "score": 0.855
+      "articles": 30,
+      "score": 0.319
     },
     "74": {
-      "articles": 19,
-      "score": 0.229
+      "articles": 21,
+      "score": 0.223
     },
     "75": {
       "articles": 19,
-      "score": 0.229
+      "score": 0.202
     },
     "76": {
-      "articles": 17,
-      "score": 0.205
+      "articles": 16,
+      "score": 0.17
     },
     "77": {
       "articles": 16,
-      "score": 0.193
+      "score": 0.17
     },
     "78": {
-      "articles": 50,
-      "score": 0.602
+      "articles": 20,
+      "score": 0.213
     },
     "79": {
-      "articles": 22,
-      "score": 0.265
+      "articles": 19,
+      "score": 0.202
     },
     "80": {
-      "articles": 21,
-      "score": 0.253
+      "articles": 57,
+      "score": 0.606
     },
     "81": {
-      "articles": 18,
-      "score": 0.217
+      "articles": 28,
+      "score": 0.298
     },
     "82": {
       "articles": 20,
-      "score": 0.241
+      "score": 0.213
     },
     "83": {
-      "articles": 20,
-      "score": 0.241
+      "articles": 55,
+      "score": 0.585
     },
     "84": {
-      "articles": 53,
-      "score": 0.639
+      "articles": 19,
+      "score": 0.202
     },
     "85": {
       "articles": 8,
-      "score": 0.096
+      "score": 0.085
     },
     "86": {
       "articles": 16,
-      "score": 0.193
+      "score": 0.17
     },
     "87": {
       "articles": 20,
-      "score": 0.241
+      "score": 0.213
     },
     "88": {
       "articles": 0,
       "score": 0.0
     },
     "89": {
-      "articles": 5,
-      "score": 0.06
+      "articles": 6,
+      "score": 0.064
     },
     "90": {
       "articles": 14,
-      "score": 0.169
+      "score": 0.149
     },
     "91": {
-      "articles": 28,
-      "score": 0.337
+      "articles": 29,
+      "score": 0.309
     },
     "92": {
-      "articles": 18,
-      "score": 0.217
+      "articles": 13,
+      "score": 0.138
     },
     "93": {
-      "articles": 18,
-      "score": 0.217
+      "articles": 3,
+      "score": 0.032
     },
     "94": {
       "articles": 15,
-      "score": 0.181
+      "score": 0.16
     },
     "95": {
       "articles": 13,
-      "score": 0.157
+      "score": 0.138
     },
     "96": {
-      "articles": 22,
-      "score": 0.265
+      "articles": 17,
+      "score": 0.181
     },
     "97": {
       "articles": 30,
-      "score": 0.361
+      "score": 0.319
     },
     "98": {
       "articles": 0,
@@ -400,43 +400,43 @@
     },
     "100": {
       "articles": 20,
-      "score": 0.241
+      "score": 0.213
     },
     "101": {
       "articles": 4,
-      "score": 0.048
+      "score": 0.043
     },
     "102": {
       "articles": 20,
-      "score": 0.241
+      "score": 0.213
     },
     "103": {
       "articles": 13,
-      "score": 0.157
+      "score": 0.138
     },
     "104": {
       "articles": 17,
-      "score": 0.205
+      "score": 0.181
     },
     "105": {
-      "articles": 83,
-      "score": 1.0
+      "articles": 49,
+      "score": 0.521
     },
     "106": {
-      "articles": 66,
-      "score": 0.795
+      "articles": 20,
+      "score": 0.213
     },
     "107": {
-      "articles": 21,
-      "score": 0.253
+      "articles": 67,
+      "score": 0.713
     },
     "108": {
-      "articles": 13,
-      "score": 0.157
+      "articles": 12,
+      "score": 0.128
     },
     "109": {
       "articles": 14,
-      "score": 0.169
+      "score": 0.149
     }
   }
 }
