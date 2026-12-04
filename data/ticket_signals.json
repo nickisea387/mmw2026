@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T07:29:18.669082+00:00",
+  "updated": "2026-12-04T16:28:18.226642+00:00",
   "signals": {
     "1": {
       "soldOut": false,
@@ -14,12 +14,12 @@
       "status": "available"
     },
     "4": {
-      "soldOut": false,
-      "status": "available"
+      "soldOut": true,
+      "status": "sold_out"
     },
     "5": {
-      "soldOut": false,
-      "status": "available"
+      "soldOut": true,
+      "status": "sold_out"
     },
     "6": {
       "soldOut": false,
@@ -30,8 +30,8 @@
       "status": "available"
     },
     "8": {
-      "soldOut": false,
-      "status": "available"
+      "soldOut": true,
+      "status": "sold_out"
     },
     "9": {
       "soldOut": false,
@@ -66,12 +66,12 @@
       "status": "available"
     },
     "17": {
-      "soldOut": false,
-      "status": "available"
+      "soldOut": true,
+      "status": "sold_out"
     },
     "18": {
-      "soldOut": false,
-      "status": "available"
+      "soldOut": true,
+      "status": "sold_out"
     },
     "19": {
       "soldOut": false,
