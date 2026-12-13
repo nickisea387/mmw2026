@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T11:49:16.223513+00:00",
+  "updated": "2026-12-13T03:27:27.992594+00:00",
   "signals": {
     "1": {
       "soldOut": false,
@@ -30,12 +30,12 @@
       "status": "available"
     },
     "8": {
-      "soldOut": false,
-      "status": "available"
+      "soldOut": true,
+      "status": "sold_out"
     },
     "9": {
-      "soldOut": false,
-      "status": "available"
+      "soldOut": true,
+      "status": "sold_out"
     },
     "10": {
       "soldOut": false,
